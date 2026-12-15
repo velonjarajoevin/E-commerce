@@ -34,7 +34,6 @@ Flight::route('/', function () {
     page('home', ['titre' => 'Accueil']);
 });
 
-<<<<<<< HEAD
 Flight::route('/categorie/@id', function ($id) {
     $categorieId = (int) $id;
     $categorie = categorie_par_id($categorieId);
@@ -52,15 +51,3 @@ Flight::route('/categorie/@id', function ($id) {
 });
 
 Flight::start();
-=======
-Flight::start();
-
-Flight::route('/produit/@id:[0-9]+', function ($id) {
-    $produit = fiche_produit($id);
-    if (!$produit) {
-        Flight::notFound();
-        return;
-    }
-    page('fiche', ['produit' => $produit, 'titre' => $produit['nom']]);
-});
->>>>>>> 3dc7b08 (fiche produit)
