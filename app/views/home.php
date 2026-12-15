@@ -31,7 +31,7 @@
                                                 <h4>Women</h4>
                                                 <p>Lorem ipsum dolor sit amet, conservisii ctetur adipiscing elit incid.</p>
                                                 <div class="main-border-button">
-                                                    <a href="/categorie/1">Discover More</a>
+                                                    <a href="/categorie/2">Discover More</a>
                                                 </div>
                                             </div>
                                         </div>
@@ -71,7 +71,7 @@
                                                 <h4>Kids</h4>
                                                 <p>Lorem ipsum dolor sit amet, conservisii ctetur adipiscing elit incid.</p>
                                                 <div class="main-border-button">
-                                                    <a href="/categorie/1">Discover More</a>
+                                                    <a href="/categorie/3">Discover More</a>
                                                 </div>
                                             </div>
                                         </div>
