@@ -50,4 +50,26 @@ Flight::route('/categorie/@id', function ($id) {
     ]);
 });
 
+Flight::route('GET /admin/produits', function () {
+    page('admin-produits', [
+        'titre' => 'Gestion des produits',
+        'categories' => liste_categories(),
+        'produits' => liste_tous_les_produits()
+    ]);
+});
+
+Flight::route('POST /admin/produits', function () {
+    $nom = trim($_POST['nom'] ?? '');
+    $description = trim($_POST['description'] ?? '');
+    $prix = $_POST['prix'] ?? '';
+    $image = trim($_POST['image'] ?? '');
+    $categorieId = (int) ($_POST['categorie_id'] ?? 0);
+
+    if ($nom !== '' && $description !== '' && is_numeric($prix) && $image !== '' && $categorieId > 0) {
+        ajouter_produit($nom, $description, (float) $prix, $image, $categorieId);
+    }
+
+    Flight::redirect('/admin/produits');
+});
+
 Flight::start();
