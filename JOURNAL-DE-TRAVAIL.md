@@ -42,7 +42,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 1 | Table `categorie`, menu issu de la base | Elisoa | Claude IA et Joe | Fait | categorie |
 | 2 | Table `produit`, liste des produits d'une catégorie | Joe | Codex et Elisoa| Fait | ajout des categoire|
 >>>>>>> 4d82bf5 (categorie)
-| 3 | Fiche produit | | | | |
+| 3 | Fiche produit | Elisoa | Claude IA et Joe | Fait | fiche produit |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
 | 6 | Backoffice : suppression, photos multiples | | | | |
