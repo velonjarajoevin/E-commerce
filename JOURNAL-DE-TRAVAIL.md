@@ -10,19 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | Promotion 19 / Groupe A |
+| Date du TD | Mardi 15 Décembre 2026|
+| Dépôt Git (URL) | https://github.com/velonjarajoevin/E-commerce.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Dernier commit rendu (hash) | layout, header, footer, chemins |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/velonjarajoevin/E-commerce.git |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | VELONJARA | Mohadjy Joevin | ETU004683 | velonjarajoevin@gmail.com | velonjarajoevin |
+| 2 | RAKOTOARISEDY | Elisoa Andrea | ETU004698 | rakotoarisedyelisoaandrea@gmail.com | Elisoa-Rakotoarisedy |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,8 +34,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Elisoa | Claude IA | Fait | installation; layout, header, footer, chemins|
+| 1 | Table `categorie`, menu issu de la base | | | En cours | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
